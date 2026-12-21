@@ -1,0 +1,10 @@
+name: ara3249
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Clockmaking Quote Builder — builds an honest clockmaking quote from materials, bench time and margin (ARA 3249, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3249:
+    main: src/main.cr
